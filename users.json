@@ -1,0 +1,15 @@
+{
+  "validUsers": [
+    {
+      "email": "hamohazem1974@gmail.com",
+      "password": "hamohamo"
+    }
+  ],
+  "invalidUsers": [
+    {
+      "email": "Nothamo1974@gmail.com",
+      "password": "nothamohamo",
+      "expectedError": "Invalid email or password"
+    }
+  ]
+}
